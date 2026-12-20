@@ -431,12 +431,12 @@ ruff format email_agent tests
 - **Python Support:** 3.11, 3.12, 3.13
 - **Test Coverage:** 75%+
 - **Last Updated:** 2025
-- **License:** MIT
+- **License:** MITNC-1.0
 - **Maintained:** Yes ✅
 
 ## 📝 License
 
-MIT License - See [LICENSE](LICENSE) file for details
+MITNC-1.0 License - See [LICENSE](LICENSE) file for details
 
 ### You Are Free To:
 - ✅ Use commercially

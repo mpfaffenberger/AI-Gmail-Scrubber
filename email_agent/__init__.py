@@ -30,7 +30,7 @@ from email_agent.tools.reasoning import ReasoningTools
 
 __version__ = "0.1.0"
 __author__ = "Michael Pfaffenberger"
-__license__ = "MIT"
+__license__ = "MITNC-1.0"
 
 __all__ = [
     # Agent and orchestration
